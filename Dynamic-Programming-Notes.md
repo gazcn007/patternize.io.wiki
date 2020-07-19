@@ -4,13 +4,13 @@
 - How many ways to find k elements to get to a sum
 - How many ways to permutate for a valid answer
 
-- 62. Unique Paths https://leetcode.com/problems/unique-paths/
+- Leetcode 62. Unique Paths https://leetcode.com/problems/unique-paths/
 
 ## Maximum/Minimum
 - Maximum Path
 - Longest Ascending Subsequence
 
-- 152. Maximum Product Subarray https://leetcode.com/problems/maximum-product-subarray/
+- Leetcode 152. Maximum Product Subarray https://leetcode.com/problems/maximum-product-subarray/
 
 ## True/False
 - Can someone win in a duel game
