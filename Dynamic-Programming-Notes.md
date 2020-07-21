@@ -18,3 +18,6 @@
 - Can we permutate for a valid answer
 
 - Leetcode 55. Jump Game https://leetcode.com/problems/jump-game/
+
+## Sequence
+- Leetcode 256. Paint House https://leetcode.com/problems/paint-house
