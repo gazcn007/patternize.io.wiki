@@ -4,8 +4,6 @@
 - How many ways to find k elements to get to a sum
 - How many ways to permutate for a valid answer
 
-- Leetcode 62. Unique Paths https://leetcode.com/problems/unique-paths/
-
 ## Maximum/Minimum
 - Maximum Path
 - Longest Ascending Subsequence
@@ -19,5 +17,23 @@
 
 - Leetcode 55. Jump Game https://leetcode.com/problems/jump-game/
 
+# Type
+
+## Coordinate
+### Overview
+- Usually given an array/sequence or grid/matrix as your input
+- Need to find a subsequence/vector/path for
+   - maximizing/minimizing a certain property
+   - counting
+   - true/false
+- State is represented by `dp[i]` and `dp[i][j]`, which are the most optimal cases for a[i] or a[i][j]
+- Initalization is usually dp[0] with a[0]
+
+### Examples
+- Leetcode 62. Unique Paths https://leetcode.com/problems/unique-paths/
+- Leetcode 63. Unique Paths II https://leetcode.com/problems/unique-paths-ii/
+- Leetcode 674. Longest Continuous Increasing Subsequence https://leetcode.com/problems/longest-continuous-increasing-subsequence/
+
 ## Sequence
 - Leetcode 256. Paint House https://leetcode.com/problems/paint-house
+
