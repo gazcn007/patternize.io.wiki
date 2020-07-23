@@ -32,7 +32,11 @@
 ### Examples
 - Leetcode 62. Unique Paths https://leetcode.com/problems/unique-paths/
 - Leetcode 63. Unique Paths II https://leetcode.com/problems/unique-paths-ii/
+- Leetcode 64. Minimum Path Sum https://leetcode.com/problems/minimum-path-sum/
 - Leetcode 674. Longest Continuous Increasing Subsequence https://leetcode.com/problems/longest-continuous-increasing-subsequence/
+- Leetcode 1277. Count Square Submatrices with All Ones
+- Leetcode 221. Maximal Square
+- Leetcode 931. Minimum Falling Path Sum
 
 ## Sequence
 - Leetcode 256. Paint House https://leetcode.com/problems/paint-house
