@@ -37,6 +37,8 @@
 - Leetcode 1277. Count Square Submatrices with All Ones
 - Leetcode 221. Maximal Square
 - Leetcode 931. Minimum Falling Path Sum
+- Leetcode 361. Bomb Enemy
+
 
 ## Sequence
 - Leetcode 256. Paint House https://leetcode.com/problems/paint-house
