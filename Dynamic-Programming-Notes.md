@@ -19,7 +19,7 @@
 
 # Type
 
-## Coordinate
+## Coordinate Based
 ### Overview
 - Usually given an array/sequence or grid/matrix as your input
 - Need to find a subsequence/vector/path for
@@ -40,6 +40,25 @@
 - Leetcode 361. Bomb Enemy
 
 
-## Sequence
+## Sequence Based
+
+### Overview
+- When make a decision for last step, it relies on the *state* of previous step
+- dp[i] and dp[i][j] are not sufficient, usually need to save more state
+- When initializing, usually add dp[0] dp[0][j] for empty sequence
+   - hence the length of dp[] or dp[][] is usually `n+1`
+- dp[i] and dp[i][j] is usually representing the optimal solution from index 0 to index (i-1) in the input array/matrix
+   - Whereas in coordinate-based, dp[i] and dp[i][j], index i and (i,j) are simply used to represent the optimal solution for index i and (i,j) in the input array/matrix
+
+- Leetcode 198. House Robber https://leetcode.com/problems/house-robber/
+- Leetcode 213. House Robber II https://leetcode.com/problems/house-robber-ii/
 - Leetcode 256. Paint House https://leetcode.com/problems/paint-house
+- Leetcode 265. Paint House II https://leetcode.com/problems/paint-house-ii/
+- Leetcode 121. Best Time to Buy and Sell Stock https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+- Leetcode 122. Best Time to Buy and Sell Stock II https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
+- Leetcode 123. Best Time to Buy and Sell Stock III https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/
+- Leetcode 188. Best Time to Buy and Sell Stock IV https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/
+
+
+
 
