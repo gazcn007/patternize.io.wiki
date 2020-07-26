@@ -30,14 +30,17 @@
 - Initalization is usually dp[0] with a[0]
 
 ### Examples
-- Leetcode 62. Unique Paths https://leetcode.com/problems/unique-paths/
-- Leetcode 63. Unique Paths II https://leetcode.com/problems/unique-paths-ii/
-- Leetcode 64. Minimum Path Sum https://leetcode.com/problems/minimum-path-sum/
-- Leetcode 674. Longest Continuous Increasing Subsequence https://leetcode.com/problems/longest-continuous-increasing-subsequence/
-- Leetcode 1277. Count Square Submatrices with All Ones
-- Leetcode 221. Maximal Square
-- Leetcode 931. Minimum Falling Path Sum
-- Leetcode 361. Bomb Enemy
+- Path:
+   - Leetcode 62. Unique Paths https://leetcode.com/problems/unique-paths/
+   - Leetcode 63. Unique Paths II https://leetcode.com/problems/unique-paths-ii/
+   - Leetcode 64. Minimum Path Sum https://leetcode.com/problems/minimum-path-sum/
+   - Leetcode 931. Minimum Falling Path Sum
+- Sequence:
+   - Leetcode 674. Longest Continuous Increasing Subsequence https://leetcode.com/problems/longest-continuous-increasing-subsequence/
+- Matrix:
+   - Leetcode 1277. Count Square Submatrices with All Ones
+   - Leetcode 221. Maximal Square
+   - Leetcode 361. Bomb Enemy
 
 
 ## Sequence Based
