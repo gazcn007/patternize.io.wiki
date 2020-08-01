@@ -43,7 +43,7 @@
    - Leetcode 361. Bomb Enemy
 
 
-## Sequence Based
+## Sequence-Based
 
 ### Overview
 - When make a decision for last step, it relies on the *state* of previous step
@@ -62,6 +62,7 @@
 - Leetcode 123. Best Time to Buy and Sell Stock III https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/
 - Leetcode 188. Best Time to Buy and Sell Stock IV https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/
 
-
+# Partition-based
+- Leetcode 279. Perfect Squares https://leetcode.com/problems/perfect-squares/
 
 
