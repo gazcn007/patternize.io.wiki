@@ -64,5 +64,5 @@
 
 # Partition-based
 - Leetcode 279. Perfect Squares https://leetcode.com/problems/perfect-squares/
-
-
+- Lintcode 437. Copy Books https://zhengyang2015.gitbooks.io/lintcode/content/copy_books_437.html
+- Leetcode 1105. Filling Bookcase Shelves https://leetcode.com/problems/filling-bookcase-shelves/
