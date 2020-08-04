@@ -63,6 +63,7 @@
 - Leetcode 188. Best Time to Buy and Sell Stock IV https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/
 
 # Partition-based
+- Leetcode 132. Palindrome Partition II https://leetcode.com/problems/palindrome-partitioning-ii/
 - Leetcode 279. Perfect Squares https://leetcode.com/problems/perfect-squares/
 - Lintcode 437. Copy Books https://zhengyang2015.gitbooks.io/lintcode/content/copy_books_437.html
 - Leetcode 1105. Filling Bookcase Shelves https://leetcode.com/problems/filling-bookcase-shelves/
